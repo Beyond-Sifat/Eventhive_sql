@@ -43,7 +43,7 @@ Attributes:
 - `title`: required and not unique because multiple events can share the same title.
 - `description`: required.
 - `category`: required.
-- `event_date`: required timestamp with time zone.
+- `date`: required timestamp with time zone.
 - `location`: required.
 - `total_seats`: greater than zero.
 - `available_seats`: between zero and `total_seats`; initially equal to `total_seats`.
